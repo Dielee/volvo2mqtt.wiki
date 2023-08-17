@@ -1,4 +1,4 @@
-## Lovelace sample card
+## Lovelace sample card (Location and Car status)
 <details>
   <summary>Show me more!</summary><blockquote>
   <br>
