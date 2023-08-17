@@ -1,4 +1,4 @@
-## Estimated efficiency.
+## Estimated efficiency
 Just change the `capacity` variable and replace `xxx` with your car VIN and you are ready.
 
 ```
